@@ -5,6 +5,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { getDatabaseConfig } from './config/database.config.js';
 import { EventsModule } from './events/events.module.js';
+import { PaymentsModule } from './payments/payments.module.js';
 
 @Module({
   imports: [ConfigModule.forRoot({
@@ -15,7 +16,8 @@ import { EventsModule } from './events/events.module.js';
     inject: [ConfigService],
     useFactory: (configService: ConfigService) => getDatabaseConfig(configService),
   }),
-  EventsModule,],
+  EventsModule,
+  PaymentsModule,],
   controllers: [AppController],
   providers: [AppService],
 })
