@@ -5,7 +5,6 @@ import {
 } from '@nestjs/terminus';
 import { RabbitmqService } from '../events/rabbitmq/rabbitmq.service.js';
 
-
 @Injectable()
 export class RabbitMQHealthIndicator {
   constructor(

@@ -17,9 +17,9 @@ import { HealthModule } from './health/health.module.js';
     inject: [ConfigService],
     useFactory: (configService: ConfigService) => getDatabaseConfig(configService),
   }),
-  EventsModule,
-  PaymentsModule,
-  HealthModule,],
+    EventsModule,
+    PaymentsModule,
+    HealthModule,],
   controllers: [AppController],
   providers: [AppService],
 })

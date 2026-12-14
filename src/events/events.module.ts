@@ -10,6 +10,7 @@ import { MetricsController } from './metrics/metrics.controller.js';
 @Module({
   imports: [ConfigModule],
   controllers: [DlqController, MetricsController],
-  providers: [RabbitmqService, PaymentQueueService, PaymentConsumerService, DlqService]
+  providers: [RabbitmqService, PaymentQueueService, PaymentConsumerService, DlqService],
+  exports: [RabbitmqService, PaymentQueueService, PaymentConsumerService, DlqService]
 })
 export class EventsModule { }
